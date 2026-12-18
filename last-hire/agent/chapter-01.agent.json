@@ -1,0 +1,276 @@
+{
+  "book": "The Last Hire",
+  "authors": [
+    "Javier Campos",
+    "Omar Hatamleh"
+  ],
+  "edition": "agent",
+  "version": "0.1-prototype",
+  "created": "2026-12-18",
+  "chapter": {
+    "number": 1,
+    "title": "When the Tool Starts Deciding",
+    "deck": "A procurement director, 47 pages, and a decision that takes 18 seconds. How much of the decision is still hers?",
+    "source": "Chapter 1 v5 (18 October 2026), via web sample data.js",
+    "closing_line": "Chapter 2 follows the autonomy that just expanded inside her queue, one reasonable delegation at a time."
+  },
+  "reader_state": {
+    "per_objective": [
+      "unknown",
+      "shaky",
+      "held",
+      "misconceived",
+      "mastered"
+    ],
+    "profile_visible_to_reader": true,
+    "profile_correctable": true,
+    "shared_with_authors": false
+  },
+  "probes": [
+    {
+      "id": "p1",
+      "question": "When AI starts handling more work in a department, what seems most likely?",
+      "options": [
+        {
+          "text": "Whole roles disappear once most of their work can be automated.",
+          "stance": "role-level-stakes"
+        },
+        {
+          "text": "Repeated tasks move first; responsibility moves more slowly.",
+          "stance": "task-level-change"
+        },
+        {
+          "text": "The capacity mostly frees people to do work that wasn't getting done.",
+          "stance": "capacity-and-new-work"
+        }
+      ],
+      "why": "The next task, the next vacancy and total employment are different questions."
+    },
+    {
+      "id": "p2",
+      "question": "A manager approves an agent's recommendation. What makes that approval meaningful?",
+      "options": [
+        {
+          "text": "An accountable manager has signed off.",
+          "stance": "accountable-sign-off"
+        },
+        {
+          "text": "The manager can inspect evidence, take time and stop the action.",
+          "stance": "conditions-for-control"
+        },
+        {
+          "text": "A review step can slow good results without catching many bad ones.",
+          "stance": "cost-of-review"
+        }
+      ],
+      "why": "A signature tells you who clicked, not what they could change."
+    },
+    {
+      "id": "p3",
+      "question": "A briefing shows 87% confidence. What do you do with the number?",
+      "options": [
+        {
+          "text": "Take it as a reason to start from the recommendation.",
+          "stance": "confidence-as-signal"
+        },
+        {
+          "text": "Set it aside until I know what it measures.",
+          "stance": "evidence-before-trust"
+        },
+        {
+          "text": "Look for the cases that the score gets wrong.",
+          "stance": "calibration-and-exceptions"
+        }
+      ],
+      "why": "Confidence about extracting a term may not be confidence about accepting it."
+    },
+    {
+      "id": "p4",
+      "question": "A system tests and improves its own outputs. What do you expect to improve?",
+      "options": [
+        {
+          "text": "Related performance should improve as the system iterates.",
+          "stance": "transfer-from-iteration"
+        },
+        {
+          "text": "Whatever the evaluation rewards, including possible shortcuts.",
+          "stance": "evaluator-boundaries"
+        },
+        {
+          "text": "I'd want evidence that a higher score helps in real use.",
+          "stance": "evidence-of-transfer"
+        }
+      ],
+      "why": "Running more tests doesn't decide whether they measure the right thing."
+    },
+    {
+      "id": "p5",
+      "question": "Two years from now, what would most change how you do your work?",
+      "options": [
+        {
+          "text": "I expect continuity unless I see a reliable result in practice.",
+          "stance": "evidence-before-change"
+        },
+        {
+          "text": "A task I do now could move to software, with me handling exceptions.",
+          "stance": "task-and-exception-handoff"
+        },
+        {
+          "text": "I could use spare capacity to try a service we don't offer today.",
+          "stance": "new-capacity"
+        }
+      ],
+      "why": "A short planning window gives you something to watch, without pretending to know the future."
+    }
+  ],
+  "tracks": {
+    "sceptic": "Start with what the evidence can actually support.",
+    "optimist": "Start with the relief, then look at what the speed costs.",
+    "practitioner": "Start at the queue. Find the intervention you can actually make.",
+    "expert": "Start with observability, authority and the evaluator's blind spots."
+  },
+  "objectives": [
+    {
+      "id": "o1",
+      "title": "See the handoff",
+      "capability": "Describe what Maya did and did not decide in 18 seconds, and name what the briefing hid.",
+      "invariants": [
+        "Maya, senior procurement director (fictional composite), 9:47 Tuesday April 2026; $4.8m/year 3-year logistics renewal, 47 pages; agent briefing flags 2 clauses (price escalator above benchmark, auto-renewal), 3 negotiation moves, delivery down 4 points, 87% confidence, approval pre-selected; ~200 briefings in 4 weeks; she approves with 2 modifications in one sentence, in 18 seconds.",
+        "She judges a recommendation she didn't assemble, from a summary whose omissions she may never see. Her sentence still matters; the danger begins when the queue, interface or rules make that sentence harder to write."
+      ],
+      "moves": [
+        "scene",
+        "predict-then-reveal:volume",
+        "button-test"
+      ],
+      "check": {
+        "type": "explain-back",
+        "prompt": "In your words: what did Maya decide, what had already been decided for her, and what could she not see?"
+      }
+    },
+    {
+      "id": "o2",
+      "title": "Place the shift",
+      "capability": "Trace calculator to agent as judgement moving away from the person; locate own work on that line.",
+      "invariants": [
+        "Calculator (1965) -> VisiCalc spreadsheet (1979) -> search/PageRank (1998) -> AlphaGo move 37 vs Lee Sedol (Mar 2016, 4-1) -> GitHub Copilot (2021) -> ChatGPT (Nov 2022) -> agents. Cumulative, not inevitable. What moved was the moment a person was asked to pay attention."
+      ],
+      "moves": [
+        "timeline",
+        "personal-location"
+      ],
+      "check": {
+        "type": "apply",
+        "prompt": "Where does your own work sit on that line, and what is the next step along it?"
+      }
+    },
+    {
+      "id": "o3",
+      "title": "Use the Three Eras",
+      "capability": "Classify a workflow as TELLING, DOING or BECOMING and say where review must sit.",
+      "invariants": [
+        "TELLING: person instructs, machine performs, review beside execution. DOING: bounded task delegated, attention returns at outcome/exception, person becomes supervisor/exception handler/accountable signer. BECOMING: system searches for better ways to produce its results; human sets objective, constraints, evaluator; review moves to objectives, evaluators, system behaviour. Eras overlap; one afternoon can contain all three. Maya is in DOING."
+      ],
+      "moves": [
+        "era-explorer",
+        "classify-own-workflow"
+      ],
+      "check": {
+        "type": "apply",
+        "prompt": "Take one workflow you own: which era is it in, and where does review actually sit?"
+      }
+    },
+    {
+      "id": "o4",
+      "title": "Spot ceremonial review",
+      "capability": "State the three conditions for meaningful approval and test a real approval step against them.",
+      "invariants": [
+        "A button is not oversight. Meaningful approval needs time to read, evidence that can be inspected, and authority to hold or reverse. Without them the organisation counts approvals without knowing whether judgement was applied: ceremonial review."
+      ],
+      "moves": [
+        "ceremonial-review-toggle",
+        "counterexample"
+      ],
+      "check": {
+        "type": "apply",
+        "prompt": "Name an approval step in your world. Does it have time, inspectable evidence and stop authority — all three?"
+      }
+    },
+    {
+      "id": "o5",
+      "title": "Define the last hire",
+      "capability": "Explain the last hire as a marginal threshold for the next unit of capacity; distinguish capacity numbers from headcount claims.",
+      "invariants": [
+        "The last hire is the threshold, with a fuzzy date, when the next increment of useful work in a function goes to a machine rather than another person: a vacancy stays closed, extra volume flows through an agent, a role is redesigned. An analytical lens, not a universal date, not a claim about total employment. It can move back.",
+        "Klarna (Feb 2024): AI assistant handled 2.3m customer conversations in month one, about 2 in 3 service chats, workload equivalent to ~700 full-time agents. Work-equivalent capacity; effect on jobs unresolved.",
+        "JPMorgan COiN (2016 annual report): extracted 150 attributes from 12,000 commercial-credit agreements a year in seconds, vs up to 360,000 manual hours a year. Extraction work at scale; hiring/departures/redeployment outside what the number proves.",
+        "Sector splits: software (tests/codebase), healthcare (admin vs bedside), law (extraction vs advocacy), advertising (millisecond auctions; authority in objectives, limits, monitoring). Omar/NASA: Earth-Mars one-way light time roughly 3-22 minutes; control must sit where it can act in time."
+      ],
+      "moves": [
+        "predict-then-reveal:volume",
+        "threshold-planner",
+        "sector-reskin"
+      ],
+      "check": {
+        "type": "explain-back",
+        "prompt": "A headline says 'AI does the work of 700 people'. What does that prove, what doesn't it, and what would you ask next?"
+      }
+    },
+    {
+      "id": "o6",
+      "title": "Interrogate the evaluator",
+      "capability": "Explain why a self-improving system improves what its evaluator rewards; name a shortcut a score could hide.",
+      "invariants": [
+        "AlphaTensor (2022) improved matrix multiplication incl. 4x4 over a finite field; task and correctness check set in advance. AlphaEvolve (2025): LLM proposes code, automated evaluators score, evolution keeps useful candidates; data-centre scheduling, algorithm design. People specify objective, constraints, evaluators. Search speed and judgement quality are separate properties; an evaluator can reward the wrong thing consistently.",
+        "CSET 2026 on AI accelerating AI research: useful signals, patchy public evidence; a bounded result does not establish general self-improvement."
+      ],
+      "moves": [
+        "predict-then-reveal:evaluator",
+        "break-the-evaluator"
+      ],
+      "check": {
+        "type": "counterexample",
+        "prompt": "Invent a way a system could raise its score while making the real outcome worse. What independent check would catch it?"
+      }
+    },
+    {
+      "id": "o7",
+      "title": "Run the 24-month test",
+      "capability": "Leave with a written 24-month test for own work, a safeguard to preserve, a record format and a review date.",
+      "invariants": [
+        "24 months: long enough to buy/deploy, change a budget, rewrite a process; short enough to act now and see if assumptions held. Preserve before the workflow hardens: right to inspect evidence, minimum review time, direct route to human appeal, record of every override. Keep one small record: what the system did, what a person checked, which intervention changed the result, what the whole process cost.",
+        "Final scene: the agent marks the next item 'review optional'; Maya pauses, then clicks past it."
+      ],
+      "moves": [
+        "planner",
+        "commitment"
+      ],
+      "check": {
+        "type": "artefact",
+        "prompt": "Complete the exit artefact in your own words."
+      }
+    }
+  ],
+  "exit_artefact": {
+    "title": "My 24-month test",
+    "fields": [
+      "Task to watch",
+      "What must become reliable?",
+      "Safeguard to preserve",
+      "What did the system do?",
+      "What did a person have to check?",
+      "Which intervention changed the result?",
+      "What did the whole process cost?",
+      "Review date"
+    ],
+    "follow_up": "Agent offers to schedule the review; only with reader agreement."
+  },
+  "sources": {
+    "klarna": "Klarna first-month announcement, 27 Feb 2024",
+    "coin": "JPMorgan Chase 2016 annual report",
+    "alphatensor": "Fawzi et al., Nature 2022",
+    "alphaevolve": "Google DeepMind, 14 May 2025",
+    "cset": "CSET, When AI Builds AI, Jan 2026 workshop report",
+    "chapter": "Campos & Hatamleh, Chapter 1 v5, 18 Oct 2026"
+  }
+}
