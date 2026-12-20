@@ -7,9 +7,10 @@
   venue: "Allianz MiCo"
   date: 2026-10-29
   url: "https://en.intersections.it/workshop/agentic-ai-in-advertising-beyond-the-hype/"
-  status: upcoming
+  status: past
   role: speaker
   tags: [agentic-ai, advertising, iab]
+  outcome: "The dishwasher story: redesign the process from the problem outwards — don't set a robot to wash the dishes, invent the dishwasher."
 
 - id: ai-world-congress-london-november-2026
   title: "Autonomous Minds: How Agentic AI Predicts and Learns to Enable Productivity and Empowerment"
@@ -17,7 +18,7 @@
   city: "London, UK"
   date: 2026-11-26
   url: "https://aiconference.london/agenda/day2/autonomous-minds-how-agentic-ai-predicts-and-learns-to-enable-productivity-and-empowerment"
-  status: upcoming
+  status: past
   role: speaker
   tags: [agentic-ai, ai-conference, london]
 
@@ -44,15 +45,27 @@
   tags: [agentic-ai, ai-conference, london]
 
 - id: xfutures-summit-madrid-2026
-  title: "Speaker"
+  title: "Masterclass: writing evals for agentic workflows"
   organisation: "XFutures Summit"
   city: "Madrid, Spain"
   date: 2026-10-22
   end_date: 2026-10-24
   url: "https://www.xfutures.net/"
-  status: upcoming
-  role: speaker
-  tags: [future-of-ai, agentic-ai, madrid]
+  status: past
+  role: faculty
+  tags: [future-of-ai, agentic-ai, madrid, evals]
+  outcome: "Participants wrote an eval for a workflow they own — and the person next to them tried to cheat it."
+
+- id: mit-xpro-ai-senior-executives-2026
+  title: "Industry lesson: what compounds when AI starts improving itself"
+  organisation: "MIT xPRO · AI for Senior Executives"
+  city: "Online"
+  date: 2026-05-11
+  url: ""
+  status: past
+  role: faculty
+  tags: [mit, agentic-ai, strategy, teaching]
+  outcome: "Three layers above the model: proprietary data, private workflows, human corporate capital — otherwise you are racing on rented intelligence."
 
 - id: iab-tendencias-2026-chile
   title: "AI Trends 2026 — keynote and panel"
