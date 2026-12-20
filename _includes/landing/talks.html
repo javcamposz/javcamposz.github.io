@@ -57,6 +57,7 @@
             {%- if t.url and t.url != "" -%}<a href="{{ t.url }}">{{ t.title }} — {{ t.organisation }}</a>{%- else -%}{{ t.title }} — {{ t.organisation }}{%- endif -%}
           </span>
           <span class="talk__org">{{ t.city }}{% if t.venue %} · {{ t.venue }}{% endif %}</span>
+          {% if t.outcome %}<span class="talk__outcome">{{ t.outcome }}</span>{% endif %}
         </span>
         <span class="talk__badge talk__badge--past">past</span>
       </li>
@@ -64,6 +65,12 @@
   </ul>
 
   <div class="landing__speaking-gallery" aria-label="Recent speaking events">
+    <figure class="speaking-shot">
+      <img src="{{ '/assets/img/mediapics/ai-world-congress-london-2026.jpg' | relative_url }}"
+           alt="Keynote at AI World Congress London, November 2026"
+           loading="lazy">
+      <figcaption>AI World Congress · London · <em>Progress looks linear. Obsolescence is sudden.</em></figcaption>
+    </figure>
     <figure class="speaking-shot">
       <img src="{{ '/assets/img/mediapics/chile-panel.jpeg' | relative_url }}"
            alt="Keynote at IAB Chile Tendencias 2026"
